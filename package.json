@@ -1,0 +1,24 @@
+{
+  "name": "ai-chatbot",
+  "version": "1.0.0",
+  "description": "\"AI-powered healthcare chatbot using NLP and FastAPI, providing multilingual patient support and real-time query handling.\"",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KalpanaB00/AI-chatbot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/KalpanaB00/AI-chatbot/issues"
+  },
+  "homepage": "https://github.com/KalpanaB00/AI-chatbot#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
